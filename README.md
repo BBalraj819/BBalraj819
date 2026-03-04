@@ -1,4 +1,19 @@
-## Hi there 👋
+## Hi, I'm Bryan 👋
+
+I'm transitioning into Software Engineering with a focus on backend development and scalable systems.
+
+### What I'm building right now
+- Mortgage Servicing API (FastAPI + SQL + Docker)
+- Distributed Log Monitoring System
+- Microservices App (Docker Compose)
+
+### Tech
+Python • FastAPI • SQL • Docker • Git • Linux (foundational) • Cloud (foundational)
+
+### Links
+- LinkedIn: www.linkedin.com/in/bryan-b-10bb5326
+
+- Resume: <optional later>
 
 <!--
 **BBalraj819/BBalraj819** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
