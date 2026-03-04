@@ -1,14 +1,31 @@
-## Hi, I'm Bryan 👋
+## Hi, I'm Bryan Balraj 👋
 
-I'm transitioning into Software Engineering with a focus on backend development and scalable systems.
+Aspiring Software Engineer transitioning from Systems Analysis into backend and scalable systems development.
 
-### What I'm building right now
+I enjoy building backend systems, APIs, and cloud-based applications.
+
+---
+
+### 🚀 What I'm Currently Building
+
 - Mortgage Servicing API (FastAPI + SQL + Docker)
 - Distributed Log Monitoring System
-- Microservices App (Docker Compose)
+- Microservices Application (Docker Compose)
 
-### Tech
-Python • FastAPI • SQL • Docker • Git • Linux (foundational) • Cloud (foundational)
+---
+
+### 💻 Tech I'm Working With
+
+Python • FastAPI • SQL • Docker • Git • Linux • Cloud Fundamentals
+
+---
+
+### 📚 Background
+
+• Former Systems Analyst – Bellevue Hospital  
+• B.S. Information Technology – Software Development  
+• Currently building backend engineering projects and strengthening cloud skills
+
 
 ### Links
 - LinkedIn: www.linkedin.com/in/bryan-b-10bb5326
